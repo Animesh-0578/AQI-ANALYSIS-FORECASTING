@@ -1,0 +1,81 @@
+================================================================================
+AIR QUALITY INDEX ANALYSIS & FORECASTING - PROJECT RESULTS
+================================================================================
+
+DATASET INFORMATION:
+--------------------------------------------------------------------------------
+Total Records: 4380
+Cities Analyzed: Delhi, Mumbai, Kolkata, Bengaluru
+Date Range: 2021-01-01 to 2023-12-31
+Duration: 3 years
+
+CITY-WISE AQI STATISTICS:
+--------------------------------------------------------------------------------
+            count    mean    std    min     25%     50%     75%     max
+City                                                                   
+Bengaluru  1095.0  101.19  35.31   3.53   73.96  100.17  127.68  187.89
+Delhi      1095.0  201.66  73.02  47.57  137.96  198.86  267.40  352.96
+Kolkata    1095.0  161.66  54.17  35.51  117.89  158.36  205.44  297.84
+Mumbai     1095.0  151.48  47.34  37.10  113.20  151.61  189.61  271.71
+
+HIGH-RISK ZONES:
+--------------------------------------------------------------------------------
+           Avg_AQI  Max_AQI  StdDev_AQI  Avg_PM2.5  Avg_PM10  Risk_Score
+City                                                                    
+Delhi       201.66   352.96       73.02     100.70    151.24     221.322
+Kolkata     161.66   297.84       54.17      81.30    121.78     181.016
+Mumbai      151.48   271.71       47.34      75.97    113.84     166.721
+Bengaluru   101.19   187.89       35.31      50.49     75.92     114.024
+
+FORECASTING RESULTS:
+--------------------------------------------------------------------------------
+Forecast Period: 6 months (180 days)
+Best Model: Prophet
+ARIMA MAE: 42.01, RMSE: 46.42
+Prophet MAE: 24.66, RMSE: 28.15
+
+POLICY RECOMMENDATIONS BY CITY:
+================================================================================
+
+Delhi:
+Risk Level: HIGH
+Recommended Actions:
+  1. Implement odd-even vehicle scheme during winter months
+  2. Strict industrial emission controls in NCR region
+  3. Promote public transport and electric vehicles
+  4. Ban construction activities during peak pollution days
+  5. Create more green zones and urban forests
+
+Mumbai:
+Risk Level: MODERATE
+Recommended Actions:
+  1. Regulate traffic congestion in peak hours
+  2. Monitor industrial emissions in suburbs
+  3. Promote coastal wind corridors
+  4. Improve public transport infrastructure
+
+Kolkata:
+Risk Level: MODERATE
+Recommended Actions:
+  1. Control vehicular emissions through regular checks
+  2. Regulate brick kilns around the city
+  3. Promote awareness during festive seasons
+  4. Enhance green cover in urban areas
+
+Bengaluru:
+Risk Level: MODERATE
+Recommended Actions:
+  1. Maintain current green cover
+  2. Regulate rapid urbanization impacts
+  3. Promote IT-park based work-from-home policies
+  4. Enhance public transport connectivity
+
+
+KEY INSIGHTS:
+================================================================================
+1. Delhi shows highest pollution levels with severe winter spikes
+2. Seasonal patterns indicate winter as critical period (Nov-Feb)
+3. Strong correlation between PM2.5, PM10 and overall AQI
+4. Weekend pollution levels slightly lower due to reduced traffic
+5. Bengaluru maintains relatively good air quality year-round
+6. Immediate action needed in Delhi and Kolkata during winter
